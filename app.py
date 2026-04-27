@@ -43,10 +43,10 @@ if st.button("Analyze News"):
 
         # Show result
         if prediction == 1:
-            st.success(f"✅ REAL NEWS ({confidence}% confidence)")
+            st.success(f"REAL NEWS ({confidence}% confidence)")
         else:
-            st.error(f"❌ FAKE NEWS ({confidence}% confidence)")
+            st.error(f"FAKE NEWS ({confidence}% confidence)")
 
 # Footer
 st.markdown("---")
-st.caption("Made with ❤️ using Streamlit")
+st.caption("Made with using Streamlit")

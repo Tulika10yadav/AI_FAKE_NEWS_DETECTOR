@@ -51,4 +51,4 @@ with open("model.pkl", "wb") as f:
 with open("vectorizer.pkl", "wb") as f:
     pickle.dump(vectorizer, f)
 
-print("✅ model.pkl and vectorizer.pkl created successfully!")
+print("model.pkl and vectorizer.pkl created successfully!")
